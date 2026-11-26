@@ -388,7 +388,15 @@ section { padding: clamp(56px, 8vw, 104px) 0; }
 
 /* Paintings, beneath the Art section */
 .gallery-wrap { padding-top: clamp(8px, 2vw, 16px); }
-.gallery-wrap > .eyebrow { text-align: center; margin-bottom: 24px; }
+.gallery-title { margin-bottom: 0; letter-spacing: 0.1em; text-align: left; }
+.gallery-title::after {
+  content: "";
+  display: block;
+  width: 28px;
+  height: 2px;
+  margin: 14px 0 32px;
+  background: var(--art);
+}
 
 /* The house: photo gallery */
 .the-house {
