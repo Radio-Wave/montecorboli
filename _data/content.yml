@@ -108,19 +108,34 @@ art:
     have dinner and unwind at Montecorboli.</p>
 
 paintings:
-  - title: Painting title
-    image: ""
-    alt: ""
-    info: Medium · size · year
-  - title: Painting title
-    image: ""
-    alt: ""
-    info: Medium · size · year
-  - title: Painting title
-    image: ""
-    alt: ""
-    info: Medium · size · year
-
+  - title: "Venetian canal"
+    image: /images/painting-venice-canal.jpg
+    alt: "A Venetian canal with a stone bridge and moored boats, in a gilt frame"
+    info: ""
+  - title: "Villa on the hill"
+    image: /images/painting-villa-on-the-hill.jpg
+    alt: "A Tuscan villa among cypresses above a sunlit green slope"
+    info: ""
+  - title: "Sailing barges"
+    image: /images/painting-sailing-barges.jpg
+    alt: "Sailing barges with rust-red sails reflected in still water"
+    info: ""
+  - title: "The waterfront"
+    image: /images/painting-waterfront-church.jpg
+    alt: "Houses and a church tower above a waterfront with boats drawn up on the shore"
+    info: ""
+  - title: "Onions and a copper pail"
+    image: /images/painting-onions-copper-pail.jpg
+    alt: "Three red onions beside a copper pail on linen"
+    info: ""
+  - title: "Droste's cacao"
+    image: /images/painting-droste-cacao.jpg
+    alt: "A tin of Droste's cacao behind a bun with jam and a glass of milk"
+    info: ""
+  - title: "Terracotta and fruit"
+    image: /images/painting-terracotta-still-life.jpg
+    alt: "A terracotta dish and bowl with apples, a plum and chicory"
+    info: ""
 house_gallery:
   heading: The house
   intro: A look around the house and garden.
