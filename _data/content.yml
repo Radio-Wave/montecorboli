@@ -34,10 +34,10 @@ carousel:
     alt: A guest bedroom with a striped blanket and shelves of books
     caption: a guest bedroom
     focus: ""
-  - image: /images/roof-terrace.jpg
-    alt: The roof terrace, looking out over wooded hills at dusk
-    caption: the roof terrace
-    focus: center 60%
+  - image: /images/painting-hills-view.jpg
+    alt: An oil painting of the hills around the house, with olive groves, cypresses and a winding road
+    caption: the hills, in oil
+    focus: ""
   - image: /images/house-evening.jpg
     alt: The back of the house at dusk, with a lit doorway under the stone stairs
     caption: evening
