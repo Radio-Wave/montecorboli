@@ -1,0 +1,38 @@
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="{{ include.home }}#top">Montecorboli</a>
+        <p>{{ c.tagline | escape }}.</p>
+      </div>
+      <div>
+        <h4>Visit</h4>
+        <ul>
+          <li><a href="{{ include.home }}#eat">{{ c.eat.title | escape }}</a></li>
+          <li><a href="{{ include.home }}#stay">{{ c.stay.title | escape }}</a></li>
+          <li><a href="{{ include.home }}#host">{{ c.host.title | escape }}</a></li>
+          <li><a href="{{ include.home }}#art">{{ c.art.title | escape }}</a></li>
+          <li><a href="{{ include.home }}#the-house">{{ c.house_gallery.heading | escape }}</a></li>
+          <li><a href="{{ include.enquire | default: '#enquire' }}">Enquire</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>{{ c.newsletter.heading | escape }}</h4>
+        <p>{{ c.newsletter.intro | escape }}</p>
+        <form data-newsletter>
+          <div class="newsletter">
+            <label class="visually-hidden" for="nl-email">Email</label>
+            <input id="nl-email" type="email" name="email" placeholder="Your email" required>
+            <input type="hidden" name="_subject" value="Newsletter sign-up">
+            <button class="btn" type="submit">Sign up</button>
+          </div>
+          <p class="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+    <div class="footer-base">
+      <span>&copy; <span data-year>{{ site.time | date: "%Y" }}</span> Montecorboli, Tuscany</span>
+      <span>English · <span title="Coming later">Italiano presto</span></span>
+    </div>
+  </div>
+</footer>

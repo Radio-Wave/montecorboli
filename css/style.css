@@ -202,6 +202,10 @@ p { margin: 0 0 1em; max-width: 62ch; }
 
 section { padding: clamp(56px, 8vw, 104px) 0; }
 .panel { background: var(--paper-2); border-top: 1px solid var(--rule-soft); border-bottom: 1px solid var(--rule-soft); }
+.form-status:empty { display: none; }
+
+/* Standalone enquiry page: the panel fills the screen above the footer */
+.page-enquire .panel { border-top: 0; min-height: 70vh; }
 
 /* ---------- Forms ---------- */
 
@@ -238,6 +242,7 @@ section { padding: clamp(56px, 8vw, 104px) 0; }
   outline-offset: 0;
   border-color: var(--accent);
 }
+.site-footer { padding: clamp(48px, 7vw, 80px) 0 28px; }
 .footer-grid {
   display: grid;
   grid-template-columns: 1.2fr 1fr 1.4fr;

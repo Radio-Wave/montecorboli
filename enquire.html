@@ -1,0 +1,34 @@
+---
+# Booking / enquiry page: send people straight here (montecorboli.../enquire/).
+# Text comes from the "enquire" fields in _data/content.yml.
+permalink: /enquire/
+---
+{%- assign c = site.data.content -%}
+{%- assign home = "/" | relative_url -%}
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Enquire · Montecorboli</title>
+<meta name="description" content="{{ c.enquire.intro | strip | escape }}">
+<meta property="og:title" content="Enquire · Montecorboli">
+<meta property="og:description" content="{{ c.enquire.intro | strip | escape }}">
+{%- if c.share_image and c.share_image != "" %}
+<meta property="og:image" content="{{ c.share_image | relative_url }}">
+{%- endif %}
+<link rel="icon" href="{{ '/favicon.svg' | relative_url }}" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;500;600&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ '/css/style.css' | relative_url }}">
+</head>
+<body class="page-enquire">
+{% include header.html home=home current="enquire" %}
+<main id="top">
+{% include enquire.html %}
+</main>
+{% include footer.html home=home %}
+<script src="{{ '/js/main.js' | relative_url }}"></script>
+</body>
+</html>

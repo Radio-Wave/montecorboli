@@ -21,21 +21,7 @@
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<header class="site-header">
-  <div class="wrap">
-    <a class="logo" href="#top">Montecorboli</a>
-    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
-    <ul class="nav" id="nav">
-      <li><a href="#eat">{{ c.eat.title | escape }}</a></li>
-      <li><a href="#stay">{{ c.stay.title | escape }}</a></li>
-      <li><a href="#host">{{ c.host.title | escape }}</a></li>
-      <li><a href="#art">{{ c.art.title | escape }}</a></li>
-      <li><a href="#the-house">{{ c.house_gallery.heading | escape }}</a></li>
-      <li><a href="#story">Our Story</a></li>
-      <li><a class="btn" href="#enquire">Enquire</a></li>
-    </ul>
-  </div>
-</header>
+{% include header.html home="" %}
 <main id="top">
 <section class="carousel" aria-roledescription="carousel" aria-label="Montecorboli in pictures">
   <div class="wrap">
@@ -138,72 +124,9 @@
 </dialog>
 {%- endif %}
 
-<section class="panel" id="enquire">
-  <div class="wrap">
-    <p class="eyebrow">enquire</p>
-    <h2>{{ c.enquire.heading | escape }}</h2>
-    <p>{{ c.enquire.intro | escape }}</p>
-    <div class="enquire">
-      <form class="form" data-enquiry>
-        <input type="hidden" name="_subject" value="Enquiry from the website">
-        <div class="full"><label for="e-name">Your name</label><input id="e-name" name="name" required autocomplete="name"></div>
-        <div class="full"><label for="e-email">Email</label><input id="e-email" type="email" name="email" required autocomplete="email"></div>
-        <div class="full"><label for="e-msg">Message</label><textarea id="e-msg" name="message" required placeholder="Dates, numbers, ideas: whatever you have so far."></textarea></div>
-        <div class="full"><button class="btn" type="submit">Send</button></div>
-        <p class="form-status" aria-live="polite"></p>
-      </form>
-      <aside class="write-direct">
-        <p class="eyebrow">or write to me directly</p>
-        <span class="tilde" aria-hidden="true"></span>
-        {%- assign email = c.host_email | strip %}
-        {%- if email != "" %}
-        <a class="host-email" href="mailto:{{ email | escape }}">{{ email | escape }}</a>
-        {%- else %}
-        <a class="host-email pending" href="#enquire">email address coming soon</a>
-        {%- endif %}
-      </aside>
-    </div>
-  </div>
-</section>
+{% include enquire.html %}
 </main>
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="footer-grid">
-      <div>
-        <a class="logo" href="#top">Montecorboli</a>
-        <p>{{ c.tagline | escape }}.</p>
-      </div>
-      <div>
-        <h4>Visit</h4>
-        <ul>
-          <li><a href="#eat">{{ c.eat.title | escape }}</a></li>
-          <li><a href="#stay">{{ c.stay.title | escape }}</a></li>
-          <li><a href="#host">{{ c.host.title | escape }}</a></li>
-          <li><a href="#art">{{ c.art.title | escape }}</a></li>
-          <li><a href="#the-house">{{ c.house_gallery.heading | escape }}</a></li>
-          <li><a href="#enquire">Enquire</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>{{ c.newsletter.heading | escape }}</h4>
-        <p>{{ c.newsletter.intro | escape }}</p>
-        <form data-newsletter>
-          <div class="newsletter">
-            <label class="visually-hidden" for="nl-email">Email</label>
-            <input id="nl-email" type="email" name="email" placeholder="Your email" required>
-            <input type="hidden" name="_subject" value="Newsletter sign-up">
-            <button class="btn" type="submit">Sign up</button>
-          </div>
-          <p class="form-status" aria-live="polite"></p>
-        </form>
-      </div>
-    </div>
-    <div class="footer-base">
-      <span>&copy; <span data-year>{{ site.time | date: "%Y" }}</span> Montecorboli, Tuscany</span>
-      <span>English · <span title="Coming later">Italiano presto</span></span>
-    </div>
-  </div>
-</footer>
+{% include footer.html home="" %}
 <script src="js/main.js"></script>
 </body>
 </html>

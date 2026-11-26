@@ -1,0 +1,15 @@
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="{{ include.home }}#top">Montecorboli</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <ul class="nav" id="nav">
+      <li><a href="{{ include.home }}#eat">{{ c.eat.title | escape }}</a></li>
+      <li><a href="{{ include.home }}#stay">{{ c.stay.title | escape }}</a></li>
+      <li><a href="{{ include.home }}#host">{{ c.host.title | escape }}</a></li>
+      <li><a href="{{ include.home }}#art">{{ c.art.title | escape }}</a></li>
+      <li><a href="{{ include.home }}#the-house">{{ c.house_gallery.heading | escape }}</a></li>
+      <li><a href="{{ include.home }}#story">Our Story</a></li>
+      <li><a class="btn" href="{{ include.enquire | default: '#enquire' }}"{% if include.current == 'enquire' %} aria-current="page"{% endif %}>Enquire</a></li>
+    </ul>
+  </div>
+</header>

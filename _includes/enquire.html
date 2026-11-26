@@ -1,0 +1,27 @@
+<section class="panel" id="enquire">
+  <div class="wrap">
+    <p class="eyebrow">enquire</p>
+    <h2>{{ c.enquire.heading | escape }}</h2>
+    <p>{{ c.enquire.intro | escape }}</p>
+    <div class="enquire">
+      <form class="form" data-enquiry>
+        <input type="hidden" name="_subject" value="Enquiry from the website">
+        <div class="full"><label for="e-name">Your name</label><input id="e-name" name="name" required autocomplete="name"></div>
+        <div class="full"><label for="e-email">Email</label><input id="e-email" type="email" name="email" required autocomplete="email"></div>
+        <div class="full"><label for="e-msg">Message</label><textarea id="e-msg" name="message" required placeholder="Dates, numbers, ideas: whatever you have so far."></textarea></div>
+        <div class="full"><button class="btn" type="submit">Send</button></div>
+        <p class="form-status" aria-live="polite"></p>
+      </form>
+      <aside class="write-direct">
+        <p class="eyebrow">or write to me directly</p>
+        <span class="tilde" aria-hidden="true"></span>
+        {%- assign email = c.host_email | strip %}
+        {%- if email != "" %}
+        <a class="host-email" href="mailto:{{ email | escape }}">{{ email | escape }}</a>
+        {%- else %}
+        <a class="host-email pending" href="#enquire">email address coming soon</a>
+        {%- endif %}
+      </aside>
+    </div>
+  </div>
+</section>
