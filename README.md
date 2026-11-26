@@ -22,7 +22,7 @@ All text and photos live in `_data/content.yml`. Edit them with [Pages CMS](http
 2. Open the `montecorboli` repository (install the Pages CMS GitHub app on it when asked).
 3. Choose **Site content**. Change the carousel, the host note, Eat/Stay/Host/Art, the paintings, the host email and the rest, then **Save**.
 
-Saving commits to `main`, and GitHub Pages rebuilds the site in a minute or two. Uploaded photos go into `images/` (paintings into `images/paintings/`). The CMS settings are in `.pages.yml`.
+Saving commits to `main`, and GitHub Pages rebuilds the site in a minute or two. Uploaded photos go into `images/` (paintings into `images/paintings/`). `images/` also holds a library of house and garden photos that aren't on the page yet, named by what they show (e.g. `round-window-view.jpg`, `kitchen-long-view.jpg`); pick any of them from the CMS media picker to swap a photo in. The CMS settings are in `.pages.yml`.
 
 `index.html` is a Jekyll template that reads `_data/content.yml`. GitHub Pages runs Jekyll for you, so there's nothing to build. Layout and design changes still happen in `index.html` and `css/style.css` (colours and fonts are at the top).
 
