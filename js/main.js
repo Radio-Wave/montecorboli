@@ -4,7 +4,7 @@
    https://formspree.io (or similar), then paste the endpoint below, e.g.
    "https://formspree.io/f/abcdwxyz". Until then, forms show a friendly note
    instead of sending. */
-const FORM_ENDPOINT = "";
+const FORM_ENDPOINT = "https://formspree.io/f/xkjrevvw";
 const NEWSLETTER_ENDPOINT = ""; // can be the same Formspree form, or a Mailchimp/Buttondown URL
 
 // Mobile nav
