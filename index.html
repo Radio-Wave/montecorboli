@@ -30,6 +30,7 @@
       <li><a href="#stay">{{ c.stay.title | escape }}</a></li>
       <li><a href="#host">{{ c.host.title | escape }}</a></li>
       <li><a href="#art">{{ c.art.title | escape }}</a></li>
+      <li><a href="#the-house">{{ c.house_gallery.heading | escape }}</a></li>
       <li><a href="#story">Our Story</a></li>
       <li><a class="btn" href="#enquire">Enquire</a></li>
     </ul>
@@ -102,6 +103,41 @@
   </div>
 </div>
 
+{%- assign g = c.house_gallery %}
+{%- if g.photos and g.photos.size > 0 %}
+<section class="the-house" id="the-house">
+  <div class="wrap">
+    <h2>{{ g.heading | escape }}</h2>
+    <span class="tilde" aria-hidden="true"></span>
+    {%- if g.intro and g.intro != "" %}
+    <p class="house-intro">{{ g.intro | escape }}</p>
+    {%- endif %}
+    <ul class="house-grid" data-house-grid>
+      {%- for p in g.photos %}
+      <li{% if forloop.index > 12 %} data-extra{% endif %}>
+        <a href="{{ p.image | relative_url }}" data-caption="{{ p.caption | escape }}">
+          <img src="{{ p.image | relative_url }}" alt="{% if p.alt and p.alt != "" %}{{ p.alt | escape }}{% else %}{{ p.caption | escape }}{% endif %}" loading="lazy">
+        </a>
+      </li>
+      {%- endfor %}
+    </ul>
+    {%- if g.photos.size > 12 %}
+    <p class="house-more"><button class="btn ghost" type="button" data-house-more hidden>Show all {{ g.photos.size }} photos</button></p>
+    {%- endif %}
+  </div>
+</section>
+
+<dialog class="lightbox" aria-label="Photo viewer">
+  <figure>
+    <img alt="">
+    <figcaption><span class="lb-caption"></span> <span class="lb-count"></span></figcaption>
+  </figure>
+  <button type="button" class="lb-close" aria-label="Close">&times;</button>
+  <button type="button" class="lb-prev" aria-label="Previous photo">&larr;</button>
+  <button type="button" class="lb-next" aria-label="Next photo">&rarr;</button>
+</dialog>
+{%- endif %}
+
 <section class="panel" id="enquire">
   <div class="wrap">
     <p class="eyebrow">enquire</p>
@@ -144,6 +180,7 @@
           <li><a href="#stay">{{ c.stay.title | escape }}</a></li>
           <li><a href="#host">{{ c.host.title | escape }}</a></li>
           <li><a href="#art">{{ c.art.title | escape }}</a></li>
+          <li><a href="#the-house">{{ c.house_gallery.heading | escape }}</a></li>
           <li><a href="#enquire">Enquire</a></li>
         </ul>
       </div>

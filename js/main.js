@@ -84,6 +84,61 @@ if (carousel) {
   start();
 }
 
+// The house: show 12 photos, then "Show all"; open any photo full size
+const houseGrid = document.querySelector("[data-house-grid]");
+const moreBtn = document.querySelector("[data-house-more]");
+if (houseGrid && moreBtn) {
+  houseGrid.classList.add("collapsed");
+  moreBtn.hidden = false;
+  moreBtn.addEventListener("click", () => {
+    houseGrid.classList.remove("collapsed");
+    moreBtn.parentElement.remove();
+  });
+}
+
+const lightbox = document.querySelector(".lightbox");
+if (houseGrid && lightbox && typeof lightbox.showModal === "function") {
+  const links = [...houseGrid.querySelectorAll("a")];
+  const img = lightbox.querySelector("img");
+  const cap = lightbox.querySelector(".lb-caption");
+  const count = lightbox.querySelector(".lb-count");
+  let at = 0;
+
+  const open = (n) => {
+    at = (n + links.length) % links.length;
+    const a = links[at];
+    img.src = a.href;
+    img.alt = a.querySelector("img").alt;
+    cap.textContent = a.dataset.caption || "";
+    count.textContent = `${at + 1} / ${links.length}`;
+    if (!lightbox.open) lightbox.showModal();
+  };
+
+  links.forEach((a, n) => a.addEventListener("click", (e) => { e.preventDefault(); open(n); }));
+  lightbox.querySelector(".lb-prev").addEventListener("click", () => open(at - 1));
+  lightbox.querySelector(".lb-next").addEventListener("click", () => open(at + 1));
+  lightbox.querySelector(".lb-close").addEventListener("click", () => lightbox.close());
+  lightbox.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowLeft") open(at - 1);
+    if (e.key === "ArrowRight") open(at + 1);
+  });
+  // Click the dark background to close
+  lightbox.addEventListener("click", (e) => {
+    if (e.target === lightbox || e.target.tagName === "FIGURE") lightbox.close();
+  });
+  lightbox.addEventListener("close", () => links[at].focus({ preventScroll: true }));
+
+  // Swipe on phones
+  let x0 = null;
+  lightbox.addEventListener("touchstart", (e) => { x0 = e.touches[0].clientX; }, { passive: true });
+  lightbox.addEventListener("touchend", (e) => {
+    if (x0 === null) return;
+    const dx = e.changedTouches[0].clientX - x0;
+    if (Math.abs(dx) > 40) open(dx < 0 ? at + 1 : at - 1);
+    x0 = null;
+  });
+}
+
 // "Ask about this painting": start the message for them
 document.querySelectorAll("[data-painting]").forEach((a) =>
   a.addEventListener("click", () => {

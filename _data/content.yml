@@ -121,6 +121,164 @@ paintings:
     alt: ""
     info: Medium · size · year
 
+house_gallery:
+  heading: The house
+  intro: A look around the house and garden.
+  photos:
+    - image: /images/house-front.jpg
+      alt: "The stone house with its pergola, in afternoon sun"
+      caption: "the house"
+    - image: /images/sitting-room-fire.jpg
+      alt: "The sitting room, with the fireplace and a sofa by the open garden doors"
+      caption: "the sitting room"
+    - image: /images/pergola-garden.jpg
+      alt: "The view from under the pergola, across the table to the garden"
+      caption: "under the pergola"
+    - image: /images/kitchen-window.jpg
+      alt: "The kitchen sink beneath an arched window, with oranges on the board"
+      caption: "the kitchen"
+    - image: /images/painted-bed.jpg
+      alt: "A painted four-poster bed in one of the guest bedrooms"
+      caption: "the painted bed"
+    - image: /images/sunset-town-view.jpg
+      alt: "The town on the hill opposite, lit by the setting sun"
+      caption: "the view at sunset"
+    - image: /images/library.jpg
+      alt: "The library, with full bookshelves and a round table of books"
+      caption: "the library"
+    - image: /images/dining-room.jpg
+      alt: "A round table set with a bowl of oranges under a woven lamp"
+      caption: "the dining room"
+    - image: /images/round-window-view.jpg
+      alt: "The hills seen through a round window"
+      caption: "the round window"
+    - image: /images/house-evening.jpg
+      alt: "The back of the house at dusk, with a lit doorway under the stone stairs"
+      caption: "evening"
+    - image: /images/guest-bedroom.jpg
+      alt: "A guest bedroom with a striped blanket and shelves of books"
+      caption: "a guest bedroom"
+    - image: /images/roof-terrace.jpg
+      alt: "The roof terrace, looking out over wooded hills at dusk"
+      caption: "the roof terrace"
+    - image: /images/house-roses.jpg
+      alt: "The house seen through a climbing rose and an old tree"
+      caption: "roses by the house"
+    - image: /images/house-olive-path.jpg
+      alt: "The house and the gravel track between the olive trees"
+      caption: "the track"
+    - image: /images/house-path-trees.jpg
+      alt: "The house under the trees beside the track"
+      caption: "under the trees"
+    - image: /images/house-winter-garden.jpg
+      alt: "The house and garden on a grey day, with the dog on the track"
+      caption: "the garden in winter"
+    - image: /images/front-door-porch.jpg
+      alt: "A blue door under a small tiled porch in the stone wall"
+      caption: "the side door"
+    - image: /images/house-side-shutters.jpg
+      alt: "The long stone wall with blue shutters, at dusk"
+      caption: "blue shutters"
+    - image: /images/house-dusk.jpg
+      alt: "The house at dusk, with warm light in the arched doorway"
+      caption: "dusk"
+    - image: /images/lunch-pergola.jpg
+      alt: "Lunch on the terrace under the pergola"
+      caption: "lunch under the pergola"
+    - image: /images/pergola-lantern.jpg
+      alt: "A lantern hanging from the pergola, with the garden beyond"
+      caption: "the pergola lantern"
+    - image: /images/pergola-table-portrait.jpg
+      alt: "The stone table and chairs under the pergola"
+      caption: "the pergola table"
+    - image: /images/terrace-table-lantern.jpg
+      alt: "A table on the terrace wall, with a lit lantern above"
+      caption: "the terrace"
+    - image: /images/doors-to-pergola.jpg
+      alt: "Open glass doors leading out to the pergola"
+      caption: "out to the pergola"
+    - image: /images/garden-blossom.jpg
+      alt: "A blossoming fruit tree in the garden, with olives beyond"
+      caption: "blossom"
+    - image: /images/garden-dusk.jpg
+      alt: "The garden at dusk, with an arch of climbing roses"
+      caption: "the garden at dusk"
+    - image: /images/garden-lawn-view.jpg
+      alt: "A lawn edged by a low stone wall, looking out over the valley"
+      caption: "the lawn"
+    - image: /images/garden-stone-basin.jpg
+      alt: "A stone basin by the garden wall, under tall trees"
+      caption: "the stone basin"
+    - image: /images/roof-terrace-chimney.jpg
+      alt: "The curved roof terrace with a stone chimney"
+      caption: "the roof terrace"
+    - image: /images/fireplace-lit.jpg
+      alt: "A fire lit in the sitting room, with sofas either side"
+      caption: "by the fire"
+    - image: /images/sitting-room-arched-doors.jpg
+      alt: "The sitting room, with the fire lit and arched doors to the garden"
+      caption: "the sitting room"
+    - image: /images/sofa-yellow-cushions.jpg
+      alt: "A pink sofa with yellow cushions beneath a landscape painting"
+      caption: "a quiet corner"
+    - image: /images/dining-sitting-room.jpg
+      alt: "The dining table and the sitting room beyond, with the fire lit"
+      caption: "the dining room"
+    - image: /images/kitchen-to-sitting-room.jpg
+      alt: "Looking from the kitchen through to the fireplace"
+      caption: "from the kitchen"
+    - image: /images/kitchen-window-sink.jpg
+      alt: "The kitchen sink by a wide window onto the garden"
+      caption: "the kitchen window"
+    - image: /images/kitchen-sink-window.jpg
+      alt: "The kitchen sink under an arched window, with copper on the wall"
+      caption: "the kitchen"
+    - image: /images/kitchen-long-view.jpg
+      alt: "The long kitchen, with the sitting room at the far end"
+      caption: "the kitchen"
+    - image: /images/kitchen-garden-door.jpg
+      alt: "The kitchen, with its door open to the garden"
+      caption: "the kitchen door"
+    - image: /images/kitchen-hob-fridge.jpg
+      alt: "The hob and the fridge, with the sitting room beyond"
+      caption: "the kitchen"
+    - image: /images/copper-hob.jpg
+      alt: "A gas hob under a copper splashback and hood"
+      caption: "the copper hob"
+    - image: /images/study-bookshelves.jpg
+      alt: "A study lined with bookshelves, with sun on the rug"
+      caption: "the study"
+    - image: /images/landing-bookshelves.jpg
+      alt: "A landing with bookshelves and a tall arched window"
+      caption: "the landing"
+    - image: /images/doorway-library.jpg
+      alt: "Looking through a doorway into the library"
+      caption: "through to the library"
+    - image: /images/room-arched-windows.jpg
+      alt: "A room with two arched windows and a chest of drawers"
+      caption: "the arched windows"
+    - image: /images/hallway-mirror.jpg
+      alt: "A hallway with a mirror, a chair and terracotta floor"
+      caption: "the hallway"
+    - image: /images/white-stairs.jpg
+      alt: "White stone steps up to a narrow staircase"
+      caption: "the stairs"
+    - image: /images/bedroom-round-window.jpg
+      alt: "A bedroom with a round window above the bed"
+      caption: "the round-window bedroom"
+    - image: /images/bedroom-wardrobe.jpg
+      alt: "A bedroom with a striped blanket and an open wardrobe"
+      caption: "a bedroom"
+    - image: /images/deep-window-hills.jpg
+      alt: "The green hills framed by a deep stone window"
+      caption: "a deep window"
+    - image: /images/deep-window-flower.jpg
+      alt: "A flower on the sill of a deep stone window"
+      caption: "a flower on the sill"
+    - image: /images/view-olive-town.jpg
+      alt: "The town on the hill, seen through olive branches"
+      caption: "the town across the valley"
+
 enquire:
   heading: Say hello.
   intro: Tell me what you're interested in and I'll get back to you.

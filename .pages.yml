@@ -119,6 +119,38 @@ content:
             type: string
             description: e.g. "Oil on canvas · 50 × 70 cm · 2025"
 
+      - name: house_gallery
+        label: The house (photo gallery)
+        type: object
+        fields:
+          - name: heading
+            label: Heading
+            type: string
+          - name: intro
+            label: Intro
+            type: text
+          - name: photos
+            label: Photos
+            description: The first 12 show straight away; the rest appear with "Show all photos".
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{caption}"
+            fields:
+              - name: image
+                label: Photo
+                type: image
+                required: true
+              - name: caption
+                label: Caption
+                type: string
+                description: Shown when the photo is opened.
+              - name: alt
+                label: Photo description
+                type: string
+                description: A short description of the photo, for people using screen readers.
+
       - name: enquire
         label: Enquire section
         type: object
