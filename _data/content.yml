@@ -132,10 +132,7 @@ paintings:
     image: /images/painting-droste-cacao.jpg
     alt: "A tin of Droste's cacao behind a bun with jam and a glass of milk"
     info: ""
-  - title: "Terracotta and fruit"
-    image: /images/painting-terracotta-still-life.jpg
-    alt: "A terracotta dish and bowl with apples, a plum and chicory"
-    info: ""
+
 house_gallery:
   heading: The house
   intro: A look around the house and garden.
